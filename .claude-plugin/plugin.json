@@ -1,0 +1,17 @@
+{
+  "name": "comprehensive-test-coverage",
+  "version": "2.0.0",
+  "description": "Universal test coverage analysis for SwiftUI apps. Focuses on user outcomes over code coverage through end-to-end journey validation, cross-platform workflows, and real service integration.",
+  "author": {
+    "name": "Blake Crane"
+  },
+  "keywords": [
+    "testing",
+    "swift-testing",
+    "swiftui",
+    "swiftdata",
+    "cloudkit",
+    "user-outcomes",
+    "cross-platform"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "comprehensive-test-coverage-dev",
+  "owner": {
+    "name": "Blake Crane"
+  },
+  "plugins": [
+    {
+      "name": "comprehensive-test-coverage",
+      "source": "./",
+      "description": "Universal test coverage analysis for SwiftUI apps."
+    }
+  ]
+}

@@ -400,17 +400,20 @@ Integration with UI-verify skill for visual regression prevention:
 ### For NetMonitor 2.2 Light Mode Bug
 ```bash
 # Create comprehensive light mode test suite
-bd create "Light mode user experience validation" \
-  --description="End-to-end testing of light mode across all screens with screenshot verification" \
-  --priority 1 --type task --deps discovered-from:gh-160
+gh issue create \
+  --title "Light mode user experience validation" \
+  --body "End-to-end testing of light mode across all screens with screenshot verification" \
+  --label "type:task,priority:high" \
+  --blocked-by 160
 ```
 
 ### For GrowWise Garden Club Simplification  
 ```bash
 # Create garden club user journey tests
-bd create "Garden Club simplified UI user testing" \
-  --description="Screenshot-verified user workflows for older demographic accessibility" \
-  --priority 1 --type task --deps discovered-from:growwise-ui-complexity
+gh issue create \
+  --title "Garden Club simplified UI user testing" \
+  --body "Screenshot-verified user workflows for older demographic accessibility" \
+  --label "type:task,priority:high"
 ```
 
 ## Key Improvements Over Original
